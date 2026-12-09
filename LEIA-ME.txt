@@ -27,6 +27,7 @@ Depois de editar os ficheiros em src/, execute python3 src/build.py (ou py -3 sr
 no Windows) a partir da pasta deste guia. A versão actualizada fica em dist/.
 
 CONTACTOS E DOMÍNIO
-O formulário prepara um email dirigido a papaoc@papaoc.com. O visitante revê e envia
-a mensagem na sua aplicação de correio. Ao mudar de alojamento, configure o DNS de
+O formulário prepara um email dirigido a geral@papaoc.ao. O visitante revê e envia
+a mensagem na sua aplicação de correio. A página de contactos apresenta também o
+email de vendas, sales@papaoc.ao. Ao mudar de alojamento, configure o DNS de
 papaoc.ao e o certificado HTTPS segundo as indicações do novo fornecedor.

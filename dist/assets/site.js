@@ -58,7 +58,7 @@ if (form) {
     event.preventDefault();
     if (!message.value.trim()) { message.focus(); return; }
     const subject = 'PAPAOC — ' + area.selectedOptions[0].text;
-    const email = 'papaoc@papaoc.com';
+    const email = 'geral@papaoc.ao';
     const url = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message.value.trim());
     const pt = document.documentElement.lang.startsWith('pt');
     const state = form.querySelector('.form-state');
