@@ -1,0 +1,396 @@
+{
+  "services": [
+    {
+      "slug": "maritimos",
+      "pt": {
+        "title": "Serviços marítimos",
+        "summary": "Afretamento e gestão de embarcações para operações offshore.",
+        "intro": "Tratamos do afretamento, da gestão de embarcações e da composição das tripulações. A escolha do navio parte da missão em mar, da carga e do tipo de apoio de que a operação precisa.",
+        "items": [
+          {
+            "title": "Afretamento e intermediação",
+            "text": "Identificação e contratação de embarcações de acordo com o âmbito da operação."
+          },
+          {
+            "title": "Abastecimento offshore",
+            "text": "Navios de apoio offshore (OSV) e de abastecimento de plataformas (PSV) para transporte de materiais e equipamentos."
+          },
+          {
+            "title": "Reboque e manuseamento de âncoras",
+            "text": "Embarcações AHTS para reboque, movimentação de âncoras e apoio a unidades flutuantes."
+          },
+          {
+            "title": "Embarcações especializadas",
+            "text": "Apoio ao mergulho, prospecção sísmica, alojamento offshore e combate a incêndios."
+          },
+          {
+            "title": "Gestão, tripulação e agência",
+            "text": "Gestão de embarcações, mobilização de tripulações e agenciamento marítimo."
+          }
+        ]
+      },
+      "en": {
+        "title": "Marine services",
+        "summary": "Vessel chartering and management for offshore operations.",
+        "intro": "We arrange charters, manage vessels and source crews. Vessel selection starts with the offshore task, the cargo and the support the operation needs.",
+        "items": [
+          {
+            "title": "Chartering and brokerage",
+            "text": "Sourcing and chartering vessels to match the scope of the operation."
+          },
+          {
+            "title": "Offshore supply",
+            "text": "Offshore support vessels (OSVs) and platform supply vessels (PSVs) transport materials and equipment."
+          },
+          {
+            "title": "Towage and anchor handling",
+            "text": "Anchor handling tug supply vessels (AHTS) support towing, anchor handling and floating installations."
+          },
+          {
+            "title": "Specialist vessels",
+            "text": "Vessels for diving support, seismic surveys, offshore accommodation and firefighting."
+          },
+          {
+            "title": "Management, crewing and agency",
+            "text": "Vessel management, crew mobilisation and marine agency services."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "submarinos",
+      "pt": {
+        "title": "Serviços submarinos",
+        "summary": "Inspecção, reparação e manutenção de activos submarinos.",
+        "intro": "Apoiamos os operadores na avaliação do estado dos seus activos submarinos e nas intervenções ao longo da vida do campo, da perfuração ao descomissionamento.",
+        "items": [
+          {
+            "title": "Inspecção e integridade",
+            "text": "Inspecção de activos submarinos para avaliar o seu estado e identificar necessidades de intervenção."
+          },
+          {
+            "title": "Reparação e manutenção",
+            "text": "Intervenções destinadas a manter ou recuperar a função dos equipamentos submarinos."
+          },
+          {
+            "title": "Levantamentos e posicionamento",
+            "text": "Levantamentos submarinos e apoio ao posicionamento durante as operações."
+          },
+          {
+            "title": "Apoio à perfuração",
+            "text": "Suporte submarino às operações de unidades de perfuração."
+          },
+          {
+            "title": "Produção e extensão de vida",
+            "text": "Apoio à melhoria da produção, à extensão da vida útil dos activos e ao descomissionamento."
+          }
+        ]
+      },
+      "en": {
+        "title": "Subsea services",
+        "summary": "Inspection, repair and maintenance of subsea assets.",
+        "intro": "We help operators assess subsea asset condition and carry out interventions throughout field life, from drilling to decommissioning.",
+        "items": [
+          {
+            "title": "Inspection and integrity",
+            "text": "Subsea asset inspections to assess condition and identify intervention needs."
+          },
+          {
+            "title": "Repair and maintenance",
+            "text": "Interventions to maintain or restore the function of subsea equipment."
+          },
+          {
+            "title": "Survey and positioning",
+            "text": "Underwater surveys and positioning support during operations."
+          },
+          {
+            "title": "Drilling support",
+            "text": "Subsea support for drilling rig operations."
+          },
+          {
+            "title": "Production and life extension",
+            "text": "Support for production enhancement, asset life extension and decommissioning."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pocos",
+      "pt": {
+        "title": "Intervenção em poços",
+        "summary": "Diagnóstico, limpeza e reparação de poços em produção ou injecção.",
+        "intro": "O diagnóstico do poço orienta a escolha da intervenção. O âmbito pode incluir a remoção de detritos, a reparação de equipamento ou modificações para produção e injecção.",
+        "items": [
+          {
+            "title": "Perfilagem e diagnóstico",
+            "text": "Recolha de registos do poço e avaliação do seu estado."
+          },
+          {
+            "title": "Limpeza do poço",
+            "text": "Remoção de detritos acumulados no interior do poço."
+          },
+          {
+            "title": "Reparação e modificação",
+            "text": "Reparação de equipamento danificado e alterações para apoiar a produção ou a injecção de fluidos."
+          },
+          {
+            "title": "Gestão da produção",
+            "text": "Acompanhamento do processo de produção do poço."
+          }
+        ]
+      },
+      "en": {
+        "title": "Well intervention",
+        "summary": "Diagnostics, cleaning and repair for production and injection wells.",
+        "intro": "Well diagnostics guide the choice of intervention. The work may involve removing debris, repairing equipment or modifying the well for production or injection.",
+        "items": [
+          {
+            "title": "Logging and diagnostics",
+            "text": "Wellbore logging and assessment of well condition."
+          },
+          {
+            "title": "Wellbore cleaning",
+            "text": "Removal of debris from the wellbore."
+          },
+          {
+            "title": "Repair and modification",
+            "text": "Repair of damaged equipment and well modifications to support production or fluid injection."
+          },
+          {
+            "title": "Production management",
+            "text": "Oversight of the well production process."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "integridade",
+      "pt": {
+        "title": "Integridade de activos",
+        "summary": "Monitorização da corrosão, avaliação estrutural e gestão da manutenção.",
+        "intro": "A condição física do activo e os riscos para as pessoas e o ambiente orientam as prioridades de manutenção.",
+        "items": [
+          {
+            "title": "Monitorização da corrosão",
+            "text": "Identificação de sinais de corrosão e acompanhamento das necessidades de tratamento."
+          },
+          {
+            "title": "Integridade estrutural",
+            "text": "Avaliação da aptidão das estruturas para as condições de serviço."
+          },
+          {
+            "title": "Avaliação de riscos",
+            "text": "Identificação e análise dos riscos que a operação apresenta para as pessoas e o ambiente."
+          },
+          {
+            "title": "Gestão da manutenção",
+            "text": "Organização dos recursos de manutenção segundo as funções e as necessidades dos activos."
+          }
+        ]
+      },
+      "en": {
+        "title": "Asset integrity",
+        "summary": "Corrosion monitoring, structural assessment and maintenance management.",
+        "intro": "The physical condition of each asset and the risks to people and the environment guide maintenance priorities.",
+        "items": [
+          {
+            "title": "Corrosion monitoring",
+            "text": "Identification of corrosion and follow-up on treatment needs."
+          },
+          {
+            "title": "Structural integrity",
+            "text": "Assessment of whether structures remain fit for their operating conditions."
+          },
+          {
+            "title": "Risk assessment",
+            "text": "Identification and assessment of operational risks to people and the environment."
+          },
+          {
+            "title": "Maintenance management",
+            "text": "Coordination of maintenance resources around asset functions and needs."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "epc",
+      "pt": {
+        "title": "Construção e EPC",
+        "summary": "Engenharia, aprovisionamento e construção até à entrega do projecto.",
+        "intro": "Partimos dos requisitos do cliente para definir o projecto de engenharia, adquirir os materiais e executar a construção.",
+        "items": [
+          {
+            "title": "Engenharia",
+            "text": "Desenvolvimento do projecto e das especificações com base nos requisitos do dono da obra."
+          },
+          {
+            "title": "Aprovisionamento",
+            "text": "Aquisição dos materiais, ferramentas e equipamentos definidos no projecto."
+          },
+          {
+            "title": "Automação e controlo industrial",
+            "text": "Fornecimento de soluções com controladores lógicos programáveis, redes industriais e monitorização de processos."
+          },
+          {
+            "title": "Construção e entrega",
+            "text": "Execução dos trabalhos de construção e entrega da obra concluída ao cliente."
+          }
+        ]
+      },
+      "en": {
+        "title": "Construction and EPC",
+        "summary": "Engineering, procurement and construction through to project handover.",
+        "intro": "We use the client’s requirements to develop the engineering design, procure the materials and carry out construction.",
+        "items": [
+          {
+            "title": "Engineering",
+            "text": "Project design and specifications based on the owner’s requirements."
+          },
+          {
+            "title": "Procurement",
+            "text": "Sourcing the materials, tools and equipment specified for the project."
+          },
+          {
+            "title": "Industrial automation and control",
+            "text": "Supply of solutions with programmable logic controllers, industrial networks and process monitoring."
+          },
+          {
+            "title": "Construction and handover",
+            "text": "Execution of construction work and handover of the completed project to the client."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "instalacoes",
+      "pt": {
+        "title": "Gestão de instalações",
+        "summary": "Manutenção, disponibilização de pessoal e aprovisionamento industrial.",
+        "intro": "Apoiamos a operação das instalações industriais em três frentes complementares.",
+        "items": [
+          {
+            "title": "Manutenção de instalações",
+            "text": "Apoio às actividades de manutenção das instalações do cliente."
+          },
+          {
+            "title": "Mobilização de pessoal",
+            "text": "Disponibilização de pessoal de acordo com as necessidades operacionais."
+          },
+          {
+            "title": "Aprovisionamento e importação",
+            "text": "Aquisição de materiais e acompanhamento da importação segundo as especificações do cliente."
+          }
+        ]
+      },
+      "en": {
+        "title": "Facilities management",
+        "summary": "Facilities maintenance, personnel supply and industrial procurement.",
+        "intro": "We support industrial facilities through three complementary services.",
+        "items": [
+          {
+            "title": "Facilities maintenance",
+            "text": "Support for maintenance activities at the client’s facilities."
+          },
+          {
+            "title": "Personnel mobilisation",
+            "text": "Personnel supply to meet operational requirements."
+          },
+          {
+            "title": "Procurement and import",
+            "text": "Material sourcing and import coordination against client specifications."
+          }
+        ]
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "valvulas",
+      "pt": {
+        "title": "Válvulas",
+        "summary": "Válvulas para isolamento, retenção e protecção de instalações industriais.",
+        "items": [
+          "Válvulas de esfera, gaveta e globo",
+          "Válvulas de retenção e de borboleta tipo wafer",
+          "Válvulas de segurança e conjuntos multiválvulas",
+          "Válvulas especiais para serviço corrosivo ou abrasivo"
+        ]
+      },
+      "en": {
+        "title": "Valves",
+        "summary": "Valves for isolation, backflow prevention and protection in industrial facilities.",
+        "items": [
+          "Ball, gate and globe valves",
+          "Check valves and wafer butterfly valves",
+          "Safety valves and multi-valve assemblies",
+          "Specialty valves for corrosive or abrasive service"
+        ]
+      }
+    },
+    {
+      "slug": "tubagens",
+      "pt": {
+        "title": "Tubagens e acessórios",
+        "summary": "Fornecimento de conjuntos de tubagem de acordo com a especificação de cada projecto.",
+        "items": [
+          "Tubos sem costura e soldados",
+          "Acessórios forjados, roscados e para soldadura",
+          "Flanges, derivações e troços de tubagem pré-fabricados",
+          "Aço carbono, aço inoxidável, duplex, superduplex e ligas de níquel"
+        ]
+      },
+      "en": {
+        "title": "Piping and fittings",
+        "summary": "Complete piping packages supplied to project specifications.",
+        "items": [
+          "Seamless and welded pipes and tubes",
+          "Forged, threaded and weld fittings",
+          "Flanges, branch outlets and prefabricated spools",
+          "Carbon steel, stainless steel, duplex, super duplex and nickel alloys"
+        ]
+      }
+    },
+    {
+      "slug": "ferramentas",
+      "pt": {
+        "title": "Ferramentas industriais",
+        "summary": "Para consultar o fornecimento de ferramentas, indique os requisitos da aplicação.",
+        "items": [
+          "Descrição da ferramenta ou referência",
+          "Dimensões e material",
+          "Quantidade necessária"
+        ]
+      },
+      "en": {
+        "title": "Industrial tooling",
+        "summary": "For tooling enquiries, provide the requirements of the application.",
+        "items": [
+          "Tool description or reference",
+          "Dimensions and material",
+          "Quantity required"
+        ]
+      }
+    },
+    {
+      "slug": "rovs",
+      "pt": {
+        "title": "ROVs",
+        "summary": "Para consultar o fornecimento de veículos submarinos operados remotamente, descreva a missão prevista.",
+        "items": [
+          "Tipo de intervenção submarina",
+          "Profundidade de operação prevista",
+          "Requisitos de observação ou de manuseamento"
+        ]
+      },
+      "en": {
+        "title": "ROVs",
+        "summary": "For remotely operated vehicle enquiries, describe the planned subsea mission.",
+        "items": [
+          "Type of subsea intervention",
+          "Expected operating depth",
+          "Observation or handling requirements"
+        ]
+      }
+    }
+  ]
+}

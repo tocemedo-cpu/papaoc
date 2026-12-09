@@ -1,0 +1,32 @@
+PAPAOC Investimentos | Website em português e inglês
+
+PUBLICAR
+Carregue o conteúdo da pasta dist/ na raiz pública do alojamento de papaoc.ao.
+O ficheiro index.html e as pastas assets/, en/ e as pastas das páginas em português
+devem ficar ao mesmo nível. O alojamento deve servir index.html ao abrir uma pasta.
+As páginas já estão prontas para publicação, com as imagens e as fontes incluídas.
+
+PRÉ-VISUALIZAR NO COMPUTADOR
+Extraia o ZIP. Se tiver Python 3 instalado, abra um terminal na pasta deste guia
+e execute o comando indicado para o seu sistema.
+
+macOS ou Linux
+    python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+
+Windows
+    py -3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+
+Abra http://127.0.0.1:8000/ no navegador. A versão inglesa fica em /en/.
+Para encerrar a pré-visualização, prima Ctrl+C.
+
+EDITAR
+src/catalog.json contém os textos dos serviços e dos equipamentos nos dois idiomas.
+src/build.py contém a estrutura das páginas, os restantes textos e o domínio canónico.
+dist/assets/ contém as fotografias, o logótipo, as fontes, o CSS e o JavaScript.
+Depois de editar os ficheiros em src/, execute python3 src/build.py (ou py -3 src/build.py
+no Windows) a partir da pasta deste guia. A versão actualizada fica em dist/.
+
+CONTACTOS E DOMÍNIO
+O formulário prepara um email dirigido a papaoc@papaoc.com. O visitante revê e envia
+a mensagem na sua aplicação de correio. Ao mudar de alojamento, configure o DNS de
+papaoc.ao e o certificado HTTPS segundo as indicações do novo fornecedor.
